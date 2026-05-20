@@ -1,0 +1,138 @@
+/* Custom font */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+/* Canvas background */
+#canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  display: block;
+}
+
+/* Base typography */
+body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #000;
+  font-weight: 300;
+  background: transparent;
+}
+
+/* Layout */
+main {
+  padding: 40px;
+  max-width: 900px;
+}
+
+/* Header */
+#header h1 {
+  font-size: clamp(72px, 12vw, 120px);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+  margin-bottom: 18px;
+}
+
+#header h2 {
+  font-size: 18px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+}
+
+#contact {
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  opacity: 0.65;
+}
+
+/* Bio */
+#bio {
+  margin-top: 14px;
+}
+
+#bio h3 {
+  display: none; /* optional: hide "Bio" label for cleaner look */
+}
+
+#bio p {
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  opacity: 0.6;
+  text-transform: uppercase;
+}
+
+/* Button section */
+#button_section {
+  margin-top: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #000;
+}
+
+#button_list {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 6px 10px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  color: #000;
+}
+
+/* Active button (square frame) */
+button.active {
+  border: 1px solid #000;
+}
+
+/* Sections */
+#digital,
+#traditional {
+  margin-top: 20px;
+}
+
+/* Hide inactive sections */
+.hidden {
+  display: none;
+}
+
+/* Images */
+.image {
+  margin-top: 20px;
+}
+
+.image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Titles under images */
+.art_title {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  opacity: 0.65;
+}
